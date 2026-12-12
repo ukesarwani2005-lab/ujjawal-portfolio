@@ -1,11 +1,1170 @@
----
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+---
+const skills = [
+  "Python",
+  "Django",
+  "Flask",
+  "PostgreSQL",
+  "n8n",
+  "VS Code",
+  "AI Video Tools",
+];
+
+const projects = [
+  {
+    number: "01",
+    title: "Salary Prediction System",
+    category: "Machine Learning",
+    description:
+      "Developed a salary prediction model using regression techniques and Random Forest. Worked on data preprocessing, feature encoding and model building.",
+    tech: ["Python", "Pandas", "Scikit-learn", "Random Forest"],
+    github: "",
+  },
+  {
+    number: "02",
+    title: "AI-Powered Diagnosis System",
+    category: "AI / Healthcare",
+    description:
+      "A hackathon project designed to analyze MRI, CT scan and X-ray images using AI concepts to assist in early disease detection.",
+    tech: ["Python", "AI", "Medical Imaging"],
+    github: "",
+  },
+  {
+    number: "03",
+    title: "Echo-Sync",
+    category: "Major Project / AI",
+    description:
+      "An edge-optimized sign language translation platform focused on real-time recognition and translation of isolated sign language gestures.",
+    tech: ["Python", "OpenCV", "MediaPipe", "NumPy"],
+    github: "https://github.com/sriramxdev/Echo-Sync",
+  },
+  {
+    number: "04",
+    title: "Gyanmanthan Travel Website",
+    category: "Web Development",
+    description:
+      "Designed a responsive travel website for the Gyanmanthan event, focusing on HTML structure, page layout and user interface design.",
+    tech: ["HTML", "CSS"],
+    github: "",
+  },
+  {
+    number: "05",
+    title: "Python Calculator",
+    category: "Python Application",
+    description:
+      "Created a basic calculator application with arithmetic operations and user input handling during college Python training.",
+    tech: ["Python", "Tkinter"],
+    github: "",
+  },
+];
+
+const experiences = [
+  {
+    role: "Python Intern",
+    organization: "IBM Watson Studio – AKTU",
+    duration: "4–5 Weeks",
+    details: [
+      "Worked on machine learning projects using IBM Watson Studio.",
+      "Developed a Salary Prediction System using regression techniques.",
+      "Implemented a Random Forest Regression model.",
+      "Gained practical experience in data preprocessing and model building.",
+    ],
+  },
+  {
+    role: "Python Trainee",
+    organization: "College Training – 1st Year",
+    duration: "1 Month",
+    details: [
+      "Learned Python functions, object-oriented programming and data structures.",
+      "Built basic applications such as a calculator.",
+      "Improved problem-solving skills through coding exercises.",
+    ],
+  },
+];
+
+const education = [
+  {
+    degree: "Bachelor of Technology",
+    field: "Computer Science & Engineering (AIML)",
+    school: "United College of Engineering and Research",
+    location: "Prayagraj, Uttar Pradesh",
+    year: "2026 – Present",
+    result: "6.13 CGPA",
+  },
+  {
+    degree: "Class XII – UP Board",
+    field: "Senior Secondary Education",
+    school: "Raja Kamlakar Inter College",
+    location: "Shankargarh",
+    year: "2022",
+    result: "69.4%",
+  },
+  {
+    degree: "Class X – UP Board",
+    field: "Secondary Education",
+    school: "Raja Kamlakar Inter College",
+    location: "Shankargarh",
+    year: "2020",
+    result: "79.1%",
+  },
+];
+
+const achievements = [
+  "Completed Python Training Program covering core programming concepts.",
+  "Completed IBM Watson Studio Internship and worked on machine learning projects.",
+  "Participated in uHack Hackathon and developed an AI-based healthcare solution.",
+  "Participated in Gyanmanthan (UIM) and developed a travel website.",
+];
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ujjawal Kesarwani – Python Developer, AI/ML enthusiast and Computer Science student. Explore my skills, experience and projects." />
+    <meta name="theme-color" content="#09090f" />
+    <title>Ujjawal Kesarwani | Developer Portfolio</title>
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a href="#home" class="logo">UK<span>.</span></a>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-contact">Contact ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero container">
+        <div class="hero-content">
+          <div class="availability">
+            <span class="pulse"></span>
+            COMPUTER SCIENCE STUDENT
+          </div>
+
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1>Ujjawal<br /><span>Kesarwani.</span></h1>
+
+          <h2>Python Developer <span class="separator">|</span> AI/ML Enthusiast</h2>
+
+          <p class="hero-description">
+            I enjoy building practical applications, exploring machine
+            learning and turning ideas into useful digital solutions.
+            Currently learning, building and growing as a developer.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="button primary">Explore My Work ↗</a>
+            <a href="/resume.pdf" download class="button secondary">Download Resume ↓</a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/ukesarwani-lab2005" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/ujjawal-kesarwani-18-445440a/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="mailto:ukesarwani2005@gmail.com">Email ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="card-top">
+            <span>PROFILE / 2026</span>
+            <span class="card-dot"></span>
+          </div>
+
+          <div class="avatar">UK</div>
+          <h3>Building with curiosity.</h3>
+          <p>Learning today. Creating tomorrow.</p>
+
+          <div class="card-divider"></div>
+
+          <div class="profile-stat">
+            <span>Focus</span>
+            <strong>Python & AI/ML</strong>
+          </div>
+          <div class="profile-stat">
+            <span>Location</span>
+            <strong>Prayagraj, India</strong>
+          </div>
+          <div class="profile-stat">
+            <span>Education</span>
+            <strong>B.Tech – CSE (AIML)</strong>
+          </div>
+
+          <div class="card-footer">OPEN TO LEARNING & OPPORTUNITIES</div>
+        </div>
+
+        <div class="scroll-indicator">SCROLL TO EXPLORE ↓</div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section container">
+        <p class="section-label">01 / ABOUT ME</p>
+        <h2 class="section-heading">A little about <span>my journey.</span></h2>
+
+        <div class="about-grid">
+          <div>
+            <p class="about-lead">
+              I'm a Computer Science and Engineering student specializing
+              in Artificial Intelligence and Machine Learning.
+            </p>
+
+            <p class="muted">
+              My journey revolves around learning Python, understanding
+              software development and exploring how artificial intelligence
+              can solve real-world problems. I have worked on academic,
+              training and hackathon projects that have helped me gain
+              practical exposure to programming and machine learning.
+            </p>
+
+            <p class="muted">
+              I'm continuously improving my problem-solving abilities and
+              looking forward to opportunities where I can learn, contribute
+              and grow as a developer.
+            </p>
+          </div>
+
+          <div class="about-highlight">
+            <span class="highlight-symbol">✳</span>
+            <h3>Learn.<br />Build.<br /><span>Improve.</span></h3>
+            <p>My approach to technology and development.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section container">
+        <p class="section-label">02 / TECHNICAL SKILLS</p>
+        <h2 class="section-heading">Tools I <span>work with.</span></h2>
+
+        <p class="muted section-intro">
+          Technologies and tools I have learned and explored through
+          training, academics and personal projects.
+        </p>
+
+        <div class="skills-grid">
+          {skills.map((skill, index) => (
+            <div class="skill-card">
+              <span class="skill-number">{String(index + 1).padStart(2, "0")}</span>
+              <span>{skill}</span>
+              <span class="skill-arrow">↗</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section container">
+        <p class="section-label">03 / EXPERIENCE & TRAINING</p>
+        <h2 class="section-heading">My learning <span>experience.</span></h2>
+
+        <div class="timeline">
+          {experiences.map((item, index) => (
+            <article class="timeline-item">
+              <div class="timeline-marker">{String(index + 1).padStart(2, "0")}</div>
+
+              <div class="timeline-content">
+                <div class="experience-meta">{item.duration}</div>
+                <h3>{item.role}</h3>
+                <p class="organization">{item.organization}</p>
+
+                <ul>
+                  {item.details.map((detail) => <li>{detail}</li>)}
+                </ul>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section container">
+        <p class="section-label">04 / FEATURED PROJECTS</p>
+        <h2 class="section-heading">Things I've <span>worked on.</span></h2>
+
+        <p class="muted section-intro">
+          A selection of academic, training and collaborative projects.
+        </p>
+
+        <div class="projects-grid">
+          {projects.map((project) => (
+            <article class="project-card">
+              <div class="project-top">
+                <span class="project-number">{project.number} / PROJECT</span>
+                <span class="project-category">{project.category}</span>
+              </div>
+
+              <h3>{project.title}</h3>
+              <p class="project-description">{project.description}</p>
+
+              <div class="tech-list">
+                {project.tech.map((tech) => <span>{tech}</span>)}
+              </div>
+
+              <div class="project-bottom">
+                <span>PERSONAL / ACADEMIC WORK</span>
+
+                {project.github ? (
+                  <a href={project.github} target="_blank" rel="noreferrer">View GitHub ↗</a>
+                ) : (
+                  <span class="private-label">Project details</span>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education" class="section container">
+        <p class="section-label">05 / EDUCATION</p>
+        <h2 class="section-heading">My academic <span>background.</span></h2>
+
+        <div class="education-list">
+          {education.map((item) => (
+            <article class="education-card">
+              <div class="education-year">{item.year}</div>
+
+              <div>
+                <h3>{item.degree}</h3>
+                <p class="organization">{item.field}</p>
+                <p class="muted">{item.school} · {item.location}</p>
+              </div>
+
+              <div class="education-result">{item.result}</div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- ACHIEVEMENTS -->
+      <section class="section container">
+        <p class="section-label">06 / CERTIFICATIONS & ACHIEVEMENTS</p>
+        <h2 class="section-heading">Milestones along <span>the way.</span></h2>
+
+        <div class="achievement-list">
+          {achievements.map((achievement, index) => (
+            <div class="achievement-item">
+              <span>0{index + 1}</span>
+              <p>{achievement}</p>
+              <span class="achievement-check">↗</span>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section container contact-section">
+        <p class="section-label">07 / GET IN TOUCH</p>
+        <h2 class="contact-heading">Have an idea?<br /><span>Let's connect.</span></h2>
+
+        <p class="muted contact-description">
+          I'm interested in learning opportunities, collaborative projects
+          and connecting with people in technology.
+        </p>
+
+        <a href="mailto:ukesarwani2005@gmail.com" class="button primary contact-button">
+          Let's Talk ↗
+        </a>
+
+        <div class="contact-grid">
+          <div>
+            <span>EMAIL</span>
+            <a href="mailto:ukesarwani2005@gmail.com">ukesarwani2005@gmail.com</a>
+          </div>
+
+          <div>
+            <span>PHONE</span>
+            <a href="tel:+917393843739">+91 73938 43739</a>
+          </div>
+
+          <div>
+            <span>GITHUB</span>
+            <a href="https://github.com/ukesarwani-lab2005" target="_blank" rel="noreferrer">ukesarwani-lab2005 ↗</a>
+          </div>
+
+          <div>
+            <span>LINKEDIN</span>
+            <a href="https://www.linkedin.com/in/ujjawal-kesarwani-18-445440a/" target="_blank" rel="noreferrer">LinkedIn Profile ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <a href="#home" class="logo">UK<span>.</span></a>
+      <p>Designed & built with Astro.</p>
+      <a href="#home">BACK TO TOP ↑</a>
+      <p class="copyright">© 2026 Ujjawal Kesarwani. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  :global(*) {
+    box-sizing: border-box;
+  }
+
+  :global(html) {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+  }
+
+  :global(body) {
+    margin: 0;
+    background: #09090f;
+    color: #f4f2fa;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+  }
+
+  :global(a) {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .container {
+    width: min(1120px, 88%);
+    margin-inline: auto;
+  }
+
+  .navbar {
+    height: 76px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(9, 9, 15, .92);
+    border-bottom: 1px solid #ffffff12;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    backdrop-filter: blur(16px);
+  }
+
+  .logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+  }
+
+  .logo span,
+  .hero h1 span,
+  .section-heading span,
+  .contact-heading span,
+  .about-highlight h3 span {
+    color: #a78bfa;
+  }
+
+  .navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+  }
+
+  .navbar nav a {
+    color: #aaa8b7;
+    font-size: 13px;
+    transition: color .2s;
+  }
+
+  .navbar nav a:hover,
+  .social-links a:hover {
+    color: #bba9ff;
+  }
+
+  .navbar nav .nav-contact {
+    color: white;
+    border: 1px solid #a78bfa70;
+    border-radius: 7px;
+    padding: 9px 15px;
+  }
+
+  .hero {
+    min-height: 660px;
+    display: grid;
+    grid-template-columns: 1.25fr .75fr;
+    align-items: center;
+    gap: 65px;
+    padding-top: 75px;
+    padding-bottom: 100px;
+    position: relative;
+  }
+
+  .availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #a78bfa40;
+    background: #a78bfa0d;
+    color: #c4b5fd;
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .pulse,
+  .card-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #9e8bfa;
+  }
+
+  .pulse {
+    box-shadow: 0 0 0 4px #a78bfa20;
+  }
+
+  .eyebrow,
+  .section-label {
+    font-size: 11px;
+    color: #a78bfa;
+    letter-spacing: 3px;
+    font-weight: 700;
+  }
+
+  .eyebrow {
+    margin: 30px 0 5px;
+  }
+
+  .hero h1 {
+    font-size: clamp(54px, 7vw, 88px);
+    line-height: .99;
+    letter-spacing: -5px;
+    margin: 0;
+    font-weight: 850;
+  }
+
+  .hero h2 {
+    font-size: 19px;
+    font-weight: 500;
+    margin: 23px 0 13px;
+    color: #dedbe8;
+  }
+
+  .separator {
+    color: #a78bfa;
+    margin: 0 5px;
+  }
+
+  .hero-description,
+  .muted {
+    color: #a3a0b0;
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .hero-description {
+    max-width: 540px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+  }
+
+  .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    padding: 13px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform .2s, background .2s;
+  }
+
+  .button:hover {
+    transform: translateY(-3px);
+  }
+
+  .primary {
+    color: #fff;
+    background: linear-gradient(110deg, #8055dc, #5740a6);
+  }
+
+  .secondary {
+    border: 1px solid #ffffff28;
+    color: #e5e0f0;
+  }
+
+  .social-links {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+  }
+
+  .social-links a {
+    color: #aaa8b7;
+    font-size: 12px;
+  }
+
+  .hero-card {
+    border: 1px solid #a78bfa3a;
+    background: linear-gradient(145deg, #171523, #101019);
+    border-radius: 17px;
+    padding: 27px;
+    box-shadow: 0 20px 80px #7054d51a;
+  }
+
+  .card-top,
+  .profile-stat,
+  .project-top,
+  .project-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card-top,
+  .card-footer {
+    color: #898597;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .avatar {
+    width: 105px;
+    height: 105px;
+    margin: 35px auto 23px;
+    border: 1px solid #a78bfa80;
+    border-radius: 50%;
+    background: radial-gradient(circle, #6044a5, #201934);
+    display: grid;
+    place-items: center;
+    font-size: 35px;
+    font-weight: 900;
+    color: white;
+  }
+
+  .hero-card h3,
+  .hero-card > p {
+    text-align: center;
+  }
+
+  .hero-card h3 {
+    font-size: 20px;
+    margin-bottom: 2px;
+  }
+
+  .hero-card > p {
+    font-size: 12px;
+    color: #a39eaf;
+  }
+
+  .card-divider {
+    height: 1px;
+    background: #ffffff16;
+    margin: 23px 0;
+  }
+
+  .profile-stat {
+    margin: 17px 0;
+    font-size: 11px;
+  }
+
+  .profile-stat span {
+    color: #9893a6;
+  }
+
+  .profile-stat strong {
+    font-weight: 600;
+  }
+
+  .card-footer {
+    border-top: 1px solid #ffffff16;
+    padding-top: 20px;
+    margin-top: 24px;
+    text-align: center;
+    color: #b8a4ff;
+  }
+
+  .scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    color: #777386;
+    letter-spacing: 2px;
+    font-size: 9px;
+  }
+
+  .section {
+    padding-top: 100px;
+    padding-bottom: 45px;
+  }
+
+  .section-label {
+    margin-bottom: 14px;
+  }
+
+  .section-heading {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    margin: 0 0 35px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-lead {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #ece8f6;
+  }
+
+  .about-highlight {
+    padding: 30px;
+    min-height: 260px;
+    border: 1px solid #a78bfa45;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1c172d, #111019);
+  }
+
+  .highlight-symbol {
+    color: #a78bfa;
+    font-size: 30px;
+  }
+
+  .about-highlight h3 {
+    font-size: 35px;
+    line-height: 1.2;
+    margin: 18px 0;
+  }
+
+  .about-highlight p {
+    color: #aaa5b8;
+    font-size: 12px;
+  }
+
+  .section-intro {
+    margin-top: -20px;
+    margin-bottom: 30px;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .skill-card {
+    min-height: 75px;
+    border: 1px solid #ffffff17;
+    border-radius: 9px;
+    background: #ffffff05;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 15px;
+    font-size: 13px;
+    transition: .2s;
+  }
+
+  .skill-card:hover,
+  .project-card:hover {
+    border-color: #a78bfa80;
+    transform: translateY(-3px);
+  }
+
+  .skill-number,
+  .skill-arrow {
+    color: #9385c2;
+    font-size: 10px;
+  }
+
+  .timeline {
+    border-left: 1px solid #a78bfa60;
+    margin-left: 12px;
+  }
+
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    margin-bottom: 35px;
+    margin-left: -13px;
+  }
+
+  .timeline-marker {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: #211933;
+    border: 1px solid #a78bfa;
+    display: grid;
+    place-items: center;
+    color: #c4b5fd;
+    font-size: 8px;
+  }
+
+  .timeline-content {
+    padding: 22px;
+    border: 1px solid #ffffff16;
+    border-radius: 10px;
+    background: #ffffff04;
+  }
+
+  .experience-meta {
+    color: #b5a2f5;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .timeline-content h3,
+  .education-card h3 {
+    margin: 7px 0 0;
+    font-size: 19px;
+  }
+
+  .organization {
+    color: #c1b5e9;
+    font-size: 13px;
+  }
+
+  .timeline-content ul {
+    padding-left: 18px;
+    color: #aaa6b5;
+    font-size: 12px;
+    line-height: 2;
+  }
+
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+  }
+
+  .project-card {
+    padding: 25px;
+    border: 1px solid #ffffff1c;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #14131d, #0e0e15);
+    transition: .2s;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+  }
+
+  .project-number,
+  .project-category {
+    color: #a99bcf;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .project-card h3 {
+    font-size: 23px;
+    margin: 28px 0 8px;
+  }
+
+  .project-description {
+    color: #a5a1b1;
+    font-size: 12px;
+    line-height: 1.9;
+    flex: 1;
+  }
+
+  .tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 17px 0;
+  }
+
+  .tech-list span {
+    background: #a78bfa13;
+    color: #c1b2f3;
+    border: 1px solid #a78bfa28;
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 9px;
+  }
+
+  .project-bottom {
+    border-top: 1px solid #ffffff17;
+    padding-top: 15px;
+    font-size: 9px;
+    color: #8e899c;
+  }
+
+  .project-bottom a {
+    color: #c5b5ff;
+    font-size: 11px;
+  }
+
+  .private-label {
+    color: #8e899c;
+  }
+
+  .education-list {
+    border-top: 1px solid #ffffff20;
+  }
+
+  .education-card {
+    display: grid;
+    grid-template-columns: 130px 1fr 100px;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 5px;
+    border-bottom: 1px solid #ffffff20;
+  }
+
+  .education-year {
+    color: #b5a2f5;
+    font-size: 12px;
+  }
+
+  .education-card h3 {
+    margin-top: 0;
+  }
+
+  .education-card .organization {
+    margin: 4px 0;
+  }
+
+  .education-card .muted {
+    font-size: 11px;
+    margin: 0;
+  }
+
+  .education-result {
+    color: #d5c9ff;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: right;
+  }
+
+  .achievement-list {
+    border-top: 1px solid #ffffff20;
+  }
+
+  .achievement-item {
+    display: grid;
+    grid-template-columns: 45px 1fr 25px;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #ffffff20;
+    padding: 15px 5px;
+  }
+
+  .achievement-item > span:first-child {
+    color: #a78bfa;
+    font-size: 11px;
+  }
+
+  .achievement-item p {
+    color: #d0ccda;
+    font-size: 13px;
+  }
+
+  .achievement-check {
+    color: #a78bfa;
+  }
+
+  .contact-section {
+    padding-bottom: 110px;
+  }
+
+  .contact-heading {
+    font-size: clamp(50px, 7vw, 78px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 20px 0;
+  }
+
+  .contact-description {
+    max-width: 480px;
+  }
+
+  .contact-button {
+    margin: 22px 0 45px;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    border-top: 1px solid #ffffff20;
+    padding-top: 28px;
+  }
+
+  .contact-grid div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .contact-grid span {
+    color: #8d879e;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .contact-grid a {
+    color: #e5def8;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer {
+    border-top: 1px solid #ffffff20;
+    padding: 28px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .footer p,
+  .footer > a:last-of-type {
+    font-size: 10px;
+    color: #898496;
+  }
+
+  .copyright {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid #ffffff13;
+    padding-top: 20px;
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 850px) {
+    .navbar nav {
+      gap: 13px;
+    }
+
+    .navbar nav a {
+      font-size: 11px;
+    }
+
+    .hero {
+      gap: 30px;
+    }
+
+    .skills-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (max-width: 650px) {
+    .navbar {
+      height: auto;
+      min-height: 65px;
+      padding: 14px 6%;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .navbar nav {
+      width: 100%;
+      overflow-x: auto;
+      padding-bottom: 5px;
+      white-space: nowrap;
+    }
+
+    .hero {
+      grid-template-columns: 1fr;
+      padding-top: 70px;
+      gap: 45px;
+    }
+
+    .hero h1 {
+      letter-spacing: -3px;
+    }
+
+    .hero-card {
+      max-width: 420px;
+      width: 100%;
+      margin: auto;
+    }
+
+    .scroll-indicator {
+      display: none;
+    }
+
+    .section {
+      padding-top: 75px;
+    }
+
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .skills-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .education-card {
+      grid-template-columns: 1fr auto;
+      gap: 7px;
+    }
+
+    .education-year {
+      grid-column: 1 / -1;
+    }
+
+    .education-result {
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .education-card > div:nth-child(2) {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .footer {
+      justify-content: center;
+      text-align: center;
+    }
+
+    .copyright {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 380px) {
+    .hero-buttons {
+      flex-direction: column;
+    }
+
+    .button {
+      width: 100%;
+    }
+
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .social-links {
+      gap: 15px;
+    }
+  }
+</style>
