@@ -18,7 +18,7 @@ const projects = [
     description:
       "Developed a salary prediction model using regression techniques and Random Forest. Worked on data preprocessing, feature encoding and model building.",
     tech: ["Python", "Pandas", "Scikit-learn", "Random Forest"],
-    github: "",
+    github: "https://github.com/ukesarwani2005-lab/Salary-Prediction-System",
   },
   {
     number: "02",
@@ -309,9 +309,24 @@ const achievements = [
 
               <div class="project-bottom">
                 <span>PERSONAL / ACADEMIC WORK</span>
+              </div>
 
+              <div class="project-actions">
                 {project.github ? (
-                  <a href={project.github} target="_blank" rel="noreferrer">View GitHub ↗</a>
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="github-project-btn"
+                  >
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        fill="currentColor"
+                        d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.25 3.12 1.71.1-.71.4-1.2.72-1.48-2.48-.28-5.09-1.24-5.09-5.51 0-1.22.43-2.22 1.15-3-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.55.23 2.7.12 2.98.72.78 1.15 1.78 1.15 3 0 4.28-2.62 5.23-5.11 5.51.4.35.76 1.03.76 2.08v3.09c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"
+                      />
+                    </svg>
+                    View GitHub ↗
+                  </a>
                 ) : (
                   <span class="private-label">Project details</span>
                 )}
@@ -902,9 +917,43 @@ const achievements = [
     color: #8e899c;
   }
 
-  .project-bottom a {
-    color: #c5b5ff;
+  /* GITHUB PROJECT BUTTON */
+
+  .project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 17px;
+  }
+
+  .github-project-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid #a78bfa70;
+    border-radius: 6px;
+    background: #a78bfa;
+    color: #09090f;
     font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    transition: all .25s ease;
+    white-space: nowrap;
+  }
+
+  .github-project-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .github-project-btn:hover {
+    background: transparent;
+    color: #c4b5fd;
+    border-color: #a78bfa;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #a78bfa25;
   }
 
   .private-label {
@@ -1165,6 +1214,14 @@ const achievements = [
 
     .social-links {
       gap: 15px;
+    }
+
+    .project-actions {
+      flex-direction: column;
+    }
+
+    .github-project-btn {
+      width: 100%;
     }
   }
 </style>
